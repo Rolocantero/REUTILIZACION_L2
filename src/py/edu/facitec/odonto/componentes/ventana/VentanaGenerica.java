@@ -66,7 +66,7 @@ public abstract class VentanaGenerica extends JDialog {
 		getContentPane().setLayout(null);
 		
 		panelFormulario = new JPanel();
-		panelFormulario.setBackground(SystemColor.activeCaption);
+		panelFormulario.setBackground(Color.RED);
 		panelFormulario.setBorder(new TitledBorder(null, getTituloFormulario(), TitledBorder.LEADING, TitledBorder.TOP, null, null));
 		panelFormulario.setBounds(10, 11, 613, 462);
 		getContentPane().add(panelFormulario);
