@@ -24,6 +24,7 @@ public abstract class VentanaGenerica extends JDialog {
 		return table;
 	}
 
+	
 
 	private JTextField tBuscador;
 	private JPanel panelFormulario;
@@ -58,8 +59,8 @@ public abstract class VentanaGenerica extends JDialog {
 		
 		//para el tamaño de ventana
 		setBounds(100, 100, 1024, 720);
-		//para centrar la ventana
-		setLocationRelativeTo(this);
+		//para centrar la ventana en pantalla
+		setLocationRelativeTo(null);
 		//evita que la ventana pierda el foco (para que no se esconda el jdialog)
 		setModal(true);
 		
@@ -95,5 +96,8 @@ public abstract class VentanaGenerica extends JDialog {
 		miToolbar.setBounds(10, 503, 602, 82);
 		getContentPane().add(miToolbar);
 
+		// Fuerza repintado correcto al abrir (necesario con null layout + componentes externos como TimePicker)
+		getContentPane().revalidate();
+		getContentPane().repaint();
 	}
 }

@@ -3,6 +3,20 @@
   <groupId>py.edu.facitec</groupId>
   <artifactId>componentes_reutilizables</artifactId>
   <version>0.0.1-SNAPSHOT</version>
+  
+  <dependencies>
+  
+  <dependency>
+    	<groupId>com.formdev</groupId>
+    	<artifactId>flatlaf</artifactId>
+    	<version>3.7.1</version>
+   		 <scope>compile</scope>
+	</dependency>
+
+  
+  </dependencies>
+  
+  
   <build>
     <sourceDirectory>src</sourceDirectory>
     <plugins>
@@ -13,7 +27,8 @@
           <release>21</release>
                
           <includes>
-          	<include>**/*</include>
+          	<!-- Solo compilar archivos Java — evita que Maven intente compilar imágenes u otros recursos -->
+          	<include>**/*.java</include>
           </includes>
           
         </configuration>

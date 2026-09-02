@@ -92,7 +92,22 @@ public class MiToolbar extends JToolBar {
 
 	}
 
-
+	//estado inicial para los botones
+	public void estadoInicial(boolean esInicial) {
+	//botones habilitados si es inicial
+		mbtNuevo.setEnabled(esInicial);
+		mbtnModificar.setEnabled(esInicial);
+		mbtnEliminar.setEnabled(esInicial);
+		mbtnSalir.setEnabled(esInicial);
+		
+		
+	//botones deshabilitados es inicial
+		mbtnGuardar.setEnabled(! esInicial);
+		mbtnCancelar.setEnabled(! esInicial);
+	}
+	
+	
+//segun a que boton apretemos llama a cada accion
 	private void setUpEvents() {
 		mbtNuevo.addActionListener(e -> acciones.nuevo());
 		mbtnModificar.addActionListener(e -> acciones.modificar());
